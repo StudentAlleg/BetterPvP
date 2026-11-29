@@ -83,7 +83,7 @@ public class PlayerInventoryMenu extends AbstractGui implements Windowed {
 
         updateInventories();
 
-        // Slots the player inventory doesn't map to show the background item
+        //TODO - describe relative elements (these are unused slots)
         setItem(5, 4, Menu.BACKGROUND_GUI_ITEM);
         setItem(8, 4, Menu.BACKGROUND_GUI_ITEM);
 
